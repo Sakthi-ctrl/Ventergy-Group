@@ -17,8 +17,9 @@ export default function HomePage() {
         <div className="wrap">
           <h1>Ventergy Venture Studio</h1>
           <p className="lead">
-            We work alongside industry experts, founders, and early customers to
-            turn hard operating problems into independent companies.
+            We collaborate with industry leaders, founders, and early adopters
+            to turn complex real-world challenges into innovative solutions,
+            scaling them into independent companies.
           </p>
         </div>
       </section>
