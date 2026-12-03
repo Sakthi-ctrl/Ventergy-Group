@@ -27,7 +27,7 @@ export function Header() {
             href={isHome ? "#techhub" : isTechhub ? "/techhub" : "/#techhub"}
             aria-current={isTechhub ? "page" : undefined}
           >
-            Innovate 41 North
+            Innovate i419
           </Link>
         </nav>
       </div>

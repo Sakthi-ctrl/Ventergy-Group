@@ -69,7 +69,7 @@ export default function HomePage() {
         <div className="wrap split">
           <div>
             <p className="tag">Regional Initiative</p>
-            <h2>Innovate 41 North</h2>
+            <h2>Innovate i419</h2>
           </div>
           <div className="section-copy">
             <p className="lead">
@@ -79,7 +79,7 @@ export default function HomePage() {
             <Link
               className="button"
               href="/techhub"
-              aria-label="Explore Innovate 41 North"
+              aria-label="Explore Innovate i419"
             >
               Explore
             </Link>
