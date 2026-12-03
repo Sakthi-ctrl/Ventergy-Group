@@ -605,6 +605,9 @@ main .section-details p {
   display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 12 / 13;
+  object-fit: cover;
+  object-position: top;
   border-radius: 18px;
 }
 
@@ -623,22 +626,36 @@ main .section-details p {
   padding: 0;
   margin: 0;
   list-style: none;
+  grid-template-columns: repeat(2, 1fr);
 }
 
 .partner-marks li {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  min-height: 110px;
-  background: #1a1a1a;
+  min-height: 130px;
+  padding: 20px 28px;
+  background: #ffffff;
   border: 1px solid var(--line);
   border-radius: 14px;
   font-weight: 700;
 }
 
-.partner-marks span {
-  font-size: 1.5rem;
+.partner-marks a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.partner-marks img {
+  max-height: 80px;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
 }
 
 @media (max-width: 960px) {
@@ -697,7 +714,8 @@ main .section-details p {
   .studio-hero {
     padding-block: 46px;
   }
-  .grid {
+  .grid,
+  .partner-marks {
     grid-template-columns: 1fr;
     gap: 24px;
   }

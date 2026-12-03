@@ -26,15 +26,22 @@ const approaches = [
 ];
 
 const teamMembers = [
-  { src: "/team-operations.webp", caption: "Venture & Operations" },
-  { src: "/team-engineering.webp", caption: "Product & Engineering" },
-  { src: "/team-commercial.webp", caption: "Commercial & Partnerships" },
+  { src: "/paul-jacoby-sr.jpg", caption: "Paul Jacoby Sr" },
+  { src: "/paul-jacoby-jr.jpg", caption: "Paul Jacoby Jr." },
+  { src: "/ramshankar-cs.jpg", caption: "Ramshankar C S" },
 ];
 
 const partners = [
-  { icon: "◆", label: "Industry" },
-  { icon: "◉", label: "Research" },
-  { icon: "✳", label: "Community" },
+  {
+    name: "Jacoby Group",
+    src: "/jacoby-group.png",
+    href: "https://www.jacoby-group.com/index.html",
+  },
+  {
+    name: "Northstar Factory",
+    src: "/northstar-factory.png",
+    href: "https://www.northstar-factory.com/",
+  },
 ];
 
 export default function StudioPage() {
@@ -75,31 +82,38 @@ export default function StudioPage() {
                     src={member.src}
                     width={480}
                     height={520}
-                    alt=""
+                    alt={member.caption}
                     loading="lazy"
                   />
                   <figcaption>{member.caption}</figcaption>
                 </figure>
               ))}
             </div>
-            <small>Illustrative team portraits</small>
           </div>
         </section>
 
         <section className="section partner-section">
           <div className="wrap">
             <h2>Our partners</h2>
-            <ul
-              className="grid partner-marks"
-              aria-label="Placeholder partner logos"
-            >
+            <ul className="grid partner-marks" aria-label="Partner logos">
               {partners.map((partner) => (
-                <li key={partner.label}>
-                  <span aria-hidden="true">{partner.icon}</span> {partner.label}
+                <li key={partner.name}>
+                  <a
+                    href={partner.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={partner.name}
+                  >
+                    <Image
+                      src={partner.src}
+                      alt={partner.name}
+                      width={260}
+                      height={90}
+                    />
+                  </a>
                 </li>
               ))}
             </ul>
-            <small>Placeholder partner logos</small>
           </div>
         </section>
       </main>
