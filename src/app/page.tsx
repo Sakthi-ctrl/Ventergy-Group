@@ -51,9 +51,8 @@ export default function HomePage() {
           </div>
           <div className="section-copy">
             <p className="lead">
-              Operators, marketers, engineers, founders, and early customers
-              build and test ideas together in our labs, then bring solutions to
-              market that can scale.
+              From uncovering opportunities to testing ideas in our labs, we
+              co-build and scale innovative solutions that transform markets.
             </p>
             <Link
               className="button"
