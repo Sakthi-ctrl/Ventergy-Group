@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Innovate i419 | Ventergy",
+  title: "i419 | Ventergy",
   description:
     "Bridging founders, businesses, universities, professionals and communities together to innovate Northwest Ohio.",
 };
@@ -32,7 +32,7 @@ export default function TechhubPage() {
           <div className="wrap split">
             <div>
               <p className="tag">Regional Initiative</p>
-              <h1>Innovate i419</h1>
+              <h1>i419</h1>
             </div>
             <p className="lead">
               Bridging founders, businesses, universities, professionals and

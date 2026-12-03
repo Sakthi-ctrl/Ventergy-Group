@@ -15,7 +15,7 @@ export default function HomePage() {
     <main>
       <section className="intro">
         <div className="wrap">
-          <h1>Ventergy Venture Studio</h1>
+          <h1>Venture Studio</h1>
           <p className="lead">
             We collaborate with industry leaders, founders, and early adopters
             to turn complex real-world challenges into innovative solutions,
@@ -69,7 +69,7 @@ export default function HomePage() {
         <div className="wrap split">
           <div>
             <p className="tag">Regional Initiative</p>
-            <h2>Innovate i419</h2>
+            <h2>i419</h2>
           </div>
           <div className="section-copy">
             <p className="lead">
@@ -79,7 +79,7 @@ export default function HomePage() {
             <Link
               className="button"
               href="/techhub"
-              aria-label="Explore Innovate i419"
+              aria-label="Explore i419"
             >
               Explore
             </Link>
