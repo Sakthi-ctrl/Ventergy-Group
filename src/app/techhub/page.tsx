@@ -33,6 +33,7 @@ export default function TechhubPage() {
             <div>
               <p className="tag">Regional Initiative</p>
               <h1>i419</h1>
+              <p className="techhub-tagline">Bringing Innovation to Toledo</p>
             </div>
             <p className="lead">
               Bridging founders, businesses, universities, professionals and

@@ -70,6 +70,7 @@ export default function HomePage() {
           <div>
             <p className="tag">Regional Initiative</p>
             <h2>i419</h2>
+            <p className="techhub-tagline">Bringing Innovation to Toledo</p>
           </div>
           <div className="section-copy">
             <p className="lead">
