@@ -4,7 +4,7 @@ import Link from "next/link";
 const projectAreas = [
   { src: "/smart-energy.webp", title: "Smart Energy" },
   { src: "/services.webp", title: "Service Tech" },
-  { src: "/civil-defense.webp", title: "Civil Defense" },
+  { src: "/civil-defense.webp", title: "Fire & Rescue" },
   { src: "/enterprise-ai.webp", title: "Enterprise AI" },
   { src: "/advanced-manufacturing.webp", title: "Advanced Manufacturing" },
   { src: "/growth-marketing.webp", title: "Growth Marketing" },
