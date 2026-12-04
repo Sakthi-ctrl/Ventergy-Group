@@ -484,7 +484,7 @@ main .section-details p {
 #techhub {
   --toledo-photo: url("/toledo.webp");
   background:
-    linear-gradient(90deg, rgba(0, 0, 0, 0.52) 0%, rgba(0, 0, 0, 0.58) 45%, rgba(0, 0, 0, 0.78) 65%, rgba(0, 0, 0, 0.82) 100%),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.14) 0%, rgba(0, 0, 0, 0.18) 45%, rgba(0, 0, 0, 0.32) 65%, rgba(0, 0, 0, 0.38) 100%),
     var(--dark) var(--toledo-photo) center 42% / cover no-repeat;
   color: #ffffff;
   min-height: clamp(440px, 42vw, 600px);
@@ -658,6 +658,11 @@ main .section-details p {
   display: block;
 }
 
+.partner-marks img.partner-logo-medium {
+  max-height: 48px;
+  max-width: 220px;
+}
+
 @media (max-width: 960px) {
   .wrap {
     width: calc(100% - 64px);
@@ -742,7 +747,7 @@ main .section-details p {
     min-height: 340px;
     padding-block: 52px;
     background-image:
-      linear-gradient(rgba(21, 41, 35, 0.62), rgba(21, 41, 35, 0.68)),
+      linear-gradient(rgba(0, 0, 0, 0.20), rgba(0, 0, 0, 0.28)),
       var(--toledo-photo);
   }
 }

@@ -77,13 +77,9 @@ export default function HomePage() {
               Bridging founders, businesses, universities, professionals and
               communities together to innovate Northwest Ohio.
             </p>
-            <Link
-              className="button"
-              href="/techhub"
-              aria-label="i419 Coming Soon"
-            >
+            <span className="button" aria-label="i419 Coming Soon">
               Coming Soon
-            </Link>
+            </span>
           </div>
         </div>
       </section>

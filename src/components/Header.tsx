@@ -7,7 +7,6 @@ export function Header() {
   const pathname = usePathname();
   const isHome = pathname === "/";
   const isStudio = pathname === "/studio";
-  const isTechhub = pathname === "/techhub";
 
   return (
     <header>
@@ -18,17 +17,12 @@ export function Header() {
         <nav aria-label="Main navigation">
           <Link href={isHome ? "#projects" : "/#projects"}>Projects</Link>
           <Link
-            href={isHome ? "#studio" : "/studio"}
+            href="/studio"
             aria-current={isStudio ? "page" : undefined}
           >
             The Studio
           </Link>
-          <Link
-            href={isHome ? "#techhub" : isTechhub ? "/techhub" : "/#techhub"}
-            aria-current={isTechhub ? "page" : undefined}
-          >
-            i419
-          </Link>
+          <Link href={isHome ? "#techhub" : "/#techhub"}>i419</Link>
         </nav>
       </div>
     </header>

@@ -41,6 +41,7 @@ const partners = [
     name: "Northstar Factory",
     src: "/northstar-factory.png",
     href: "https://www.northstar-factory.com/",
+    imageClassName: "partner-logo-medium",
   },
 ];
 
@@ -109,6 +110,7 @@ export default function StudioPage() {
                       alt={partner.name}
                       width={260}
                       height={90}
+                      className={partner.imageClassName}
                     />
                   </a>
                 </li>
