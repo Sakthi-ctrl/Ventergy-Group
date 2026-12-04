@@ -80,9 +80,9 @@ export default function HomePage() {
             <Link
               className="button"
               href="/techhub"
-              aria-label="Explore i419"
+              aria-label="i419 Coming Soon"
             >
-              Explore
+              Coming Soon
             </Link>
           </div>
         </div>
