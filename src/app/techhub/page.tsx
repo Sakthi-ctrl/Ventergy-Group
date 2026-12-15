@@ -59,37 +59,41 @@ export default function TechhubPage() {
     <div className="i419-page">
       <main>
         <section className="hero">
-          <div className="hero-inner">
-            <div className="brand">
-              <span>i</span>419
+          <div className="wrap">
+            <div className="hero-inner">
+              <div className="brand">
+                <span>i</span>419
+              </div>
+              <small>The Regional Innovation Engine</small>
+              <h1>Let&apos;s innovate Northwest Ohio. Together.</h1>
+              <p>
+                Bridging founders, businesses, universities, professionals and
+                communities together to innovate Northwest Ohio.
+              </p>
             </div>
-            <small>The Regional Innovation Engine</small>
-            <h1>Let&apos;s innovate Northwest Ohio. Together.</h1>
-            <p>
-              Bridging founders, businesses, universities, professionals and
-              communities together to innovate Northwest Ohio.
-            </p>
           </div>
         </section>
 
         <section className="mist">
-          <small>Our purpose</small>
-          <h2>Connecting people. Unlocking possibilities.</h2>
-          <p>
-            We bring together ideas, expertise, technology and opportunities to
-            inspire entrepreneurship, accelerate business growth and enable
-            regional innovation.
-          </p>
-          <strong>
-            Turning insights into action and innovation into real-world impact.
-          </strong>
-          <p className="meta">
-            Inspire · Accelerate · Transform · Collaborate
-          </p>
+          <div className="wrap">
+            <small>Our purpose</small>
+            <h2>Connecting people. Unlocking possibilities.</h2>
+            <p>
+              We bring together ideas, expertise, technology and opportunities to
+              inspire entrepreneurship, accelerate business growth and enable
+              regional innovation.
+            </p>
+            <strong>
+              Turning insights into action and innovation into real-world impact.
+            </strong>
+            <p className="meta">
+              Inspire · Accelerate · Transform · Collaborate
+            </p>
+          </div>
         </section>
 
         <section className="talks-section">
-          <div className="split">
+          <div className="wrap split">
             <div>
               <h2>Glass City Talks</h2>
             </div>
@@ -111,31 +115,33 @@ export default function TechhubPage() {
         </section>
 
         <section>
-          <h2>Our programs</h2>
-          <p>
-            Creating pathways for people and organizations to learn, build,
-            transform and grow.
-          </p>
-          <div className="grid">
-            {programs.map((program) => (
-              <article key={program.title} className="card visual-card">
-                <img
-                  alt={program.alt}
-                  className="editorial"
-                  src={program.image}
-                />
-                <small>{program.eyebrow}</small>
-                <h3>{program.title}</h3>
-                <p>{program.description}</p>
-                <span
-                  className={
-                    program.isHighlight ? "program-link" : "program-status"
-                  }
-                >
-                  {program.status}
-                </span>
-              </article>
-            ))}
+          <div className="wrap">
+            <h2>Our programs</h2>
+            <p>
+              Creating pathways for people and organizations to learn, build,
+              transform and grow.
+            </p>
+            <div className="grid">
+              {programs.map((program) => (
+                <article key={program.title} className="card visual-card">
+                  <img
+                    alt={program.alt}
+                    className="editorial"
+                    src={program.image}
+                  />
+                  <small>{program.eyebrow}</small>
+                  <h3>{program.title}</h3>
+                  <p>{program.description}</p>
+                  <span
+                    className={
+                      program.isHighlight ? "program-link" : "program-status"
+                    }
+                  >
+                    {program.status}
+                  </span>
+                </article>
+              ))}
+            </div>
           </div>
         </section>
       </main>

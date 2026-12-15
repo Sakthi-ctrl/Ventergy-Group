@@ -5,7 +5,7 @@
 }
 
 .i419-page section {
-  padding: 64px max(6vw, 24px);
+  padding: 64px 0;
 }
 
 .i419-page h1,
@@ -65,7 +65,6 @@
   grid-template-columns: 1fr 1fr;
   gap: 48px;
   align-items: center;
-  width: 100%;
 }
 
 .i419-page .talks-tag {
@@ -206,7 +205,7 @@
   padding: 0 24px 24px;
 }
 
-.i419-page .visual-card > .editorial {
+.i419-page .visual-card>.editorial {
   width: calc(100% + 48px);
   max-width: none;
   margin: 0 -24px 24px;
@@ -225,6 +224,7 @@
 }
 
 @media (max-width: 700px) {
+
   .i419-page .grid,
   .i419-page .split {
     grid-template-columns: 1fr;
