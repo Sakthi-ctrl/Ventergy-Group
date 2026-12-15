@@ -91,7 +91,6 @@ export default function TechhubPage() {
         <section className="talks-section">
           <div className="split">
             <div>
-              <small className="talks-tag">Speaker Series</small>
               <h2>Glass City Talks</h2>
             </div>
             <div>
