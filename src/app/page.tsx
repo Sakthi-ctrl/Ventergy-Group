@@ -77,9 +77,13 @@ export default function HomePage() {
               Bridging founders, businesses, universities, professionals and
               communities together to innovate Northwest Ohio.
             </p>
-            <span className="button" aria-label="i419 Coming Soon">
-              Coming Soon
-            </span>
+            <Link
+              className="button"
+              href="/i419"
+              aria-label="Explore i419"
+            >
+              Explore Now
+            </Link>
           </div>
         </div>
       </section>

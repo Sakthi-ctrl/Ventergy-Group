@@ -616,6 +616,14 @@ main .section-details p {
   margin-top: 12px;
 }
 
+.studio-roster .team-role {
+  display: block;
+  font-weight: 400;
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.72);
+  margin-top: 4px;
+}
+
 .studio-page main small {
   display: block;
   margin-top: 18px;

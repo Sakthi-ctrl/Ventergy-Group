@@ -1,0 +1,242 @@
+.i419-page {
+  color: #203b3a;
+  background: #ffffff;
+  font: 16px/1.65 Inter, Arial, sans-serif;
+}
+
+.i419-page section {
+  padding: 64px max(6vw, 24px);
+}
+
+.i419-page h1,
+.i419-page h2,
+.i419-page h3 {
+  line-height: 1.12;
+  margin: 12px 0 20px;
+  color: #203b3a;
+}
+
+.i419-page h1 {
+  font-size: clamp(40px, 6vw, 80px);
+  letter-spacing: -3px;
+}
+
+.i419-page h2 {
+  font-size: clamp(28px, 4vw, 48px);
+  letter-spacing: -1.5px;
+}
+
+.i419-page h3 {
+  font-size: 24px;
+}
+
+.i419-page p {
+  max-width: 760px;
+  color: #526b69;
+}
+
+.i419-page small,
+.i419-page .eyebrow {
+  display: block;
+  color: #397e7b;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.i419-page .mist {
+  background: #f0f6f5;
+}
+
+.i419-page .talks-section {
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.32) 48%, rgba(0, 0, 0, 0.50) 100%),
+    #182423 url("/glass-city-talks.jpg") center / cover no-repeat;
+  color: #ffffff;
+  min-height: clamp(420px, 40vw, 560px);
+  display: flex;
+  align-items: center;
+  padding-block: clamp(72px, 9vw, 128px);
+}
+
+.i419-page .split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+  width: 100%;
+}
+
+.i419-page .talks-tag {
+  color: #d9f47b;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+
+.i419-page .talks-section h2 {
+  color: #ffffff;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 1.05;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.i419-page .talks-lead {
+  font-size: clamp(1.65rem, 3vw, 2.4rem);
+  line-height: 1.28;
+  font-weight: 500;
+  color: #ffffff;
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.i419-page .talks-body {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #e4eee5;
+  margin: 0 0 14px;
+}
+
+.i419-page .talks-meta {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #d9f47b;
+  margin: 0 0 4px;
+}
+
+.i419-page .talks-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 12px 24px;
+  background: #d9f47b;
+  color: #17221c;
+  font-size: 14px;
+  font-weight: 750;
+  margin-top: 20px;
+}
+
+.i419-page .brand {
+  font-size: 80px;
+  font-weight: 800;
+  letter-spacing: -5px;
+  line-height: 1;
+  color: #203b3a;
+  margin-bottom: 12px;
+}
+
+.i419-page .brand span {
+  color: #397e7b;
+}
+
+.i419-page .grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.i419-page .card {
+  border: 1px solid #dde8e6;
+  border-radius: 16px;
+  padding: 28px;
+  background: #ffffff;
+}
+
+.i419-page .hero {
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.42) 0%, rgba(0, 0, 0, 0.34) 50%, rgba(0, 0, 0, 0.28) 100%),
+    #182423 url("/toledo.webp") center 42% / cover no-repeat;
+  min-height: clamp(440px, 44vw, 600px);
+  display: flex;
+  align-items: center;
+  padding-block: clamp(72px, 9vw, 128px);
+}
+
+.i419-page .hero-inner {
+  max-width: 820px;
+}
+
+.i419-page .hero .brand {
+  color: #ffffff;
+}
+
+.i419-page .hero .brand span {
+  color: #6fd3ce;
+}
+
+.i419-page .hero small {
+  color: #c5dedb;
+}
+
+.i419-page .hero h1 {
+  color: #ffffff;
+}
+
+.i419-page .hero p {
+  color: #e4eee5;
+}
+
+.i419-page .meta {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  font-weight: 700;
+  color: #397e7b;
+  margin-top: 16px;
+}
+
+.i419-page .editorial {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: cover;
+  border-radius: 16px;
+  background: #dce9e6;
+}
+
+.i419-page .visual-card {
+  overflow: hidden;
+  padding: 0 24px 24px;
+}
+
+.i419-page .visual-card > .editorial {
+  width: calc(100% + 48px);
+  max-width: none;
+  margin: 0 -24px 24px;
+  height: 260px;
+  border-radius: 0;
+}
+
+.i419-page .program-link {
+  color: #397e7b;
+  font-weight: 600;
+}
+
+.i419-page .program-status {
+  color: #526b69;
+  font-weight: 500;
+}
+
+@media (max-width: 700px) {
+  .i419-page .grid,
+  .i419-page .split {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .i419-page .brand {
+    font-size: 64px;
+  }
+
+  .i419-page .hero {
+    min-height: 360px;
+    padding-block: 56px;
+  }
+}

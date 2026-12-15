@@ -26,9 +26,21 @@ const approaches = [
 ];
 
 const teamMembers = [
-  { src: "/paul-jacoby-sr.jpg", caption: "Paul Jacoby Sr" },
-  { src: "/paul-jacoby-jr.jpg", caption: "Paul Jacoby Jr." },
-  { src: "/ramshankar-cs.jpg", caption: "Ramshankar C S" },
+  {
+    src: "/paul-jacoby-jr.jpg",
+    name: "Paul Jacoby Jr.",
+    role: "Chief Executive Officer",
+  },
+  {
+    src: "/paul-jacoby-sr.jpg",
+    name: "Paul Jacoby Sr.",
+    role: "Business Advisor",
+  },
+  {
+    src: "/ramshankar-cs.jpg",
+    name: "Ramshankar C S",
+    role: "Strategy & Innovation Advisor",
+  },
 ];
 
 const partners = [
@@ -78,15 +90,18 @@ export default function StudioPage() {
             <h2>The team</h2>
             <div className="grid">
               {teamMembers.map((member) => (
-                <figure key={member.caption}>
+                <figure key={member.name}>
                   <Image
                     src={member.src}
                     width={480}
                     height={520}
-                    alt={member.caption}
+                    alt={member.name}
                     loading="lazy"
                   />
-                  <figcaption>{member.caption}</figcaption>
+                  <figcaption>
+                    {member.name}
+                    <span className="team-role">{member.role}</span>
+                  </figcaption>
                 </figure>
               ))}
             </div>

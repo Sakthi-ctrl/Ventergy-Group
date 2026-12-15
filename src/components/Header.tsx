@@ -7,6 +7,7 @@ export function Header() {
   const pathname = usePathname();
   const isHome = pathname === "/";
   const isStudio = pathname === "/studio";
+  const isI419 = pathname === "/i419" || pathname === "/techhub";
 
   return (
     <header>
@@ -22,7 +23,12 @@ export function Header() {
           >
             The Studio
           </Link>
-          <Link href={isHome ? "#techhub" : "/#techhub"}>i419</Link>
+          <Link
+            href="/i419"
+            aria-current={isI419 ? "page" : undefined}
+          >
+            i419
+          </Link>
         </nav>
       </div>
     </header>
