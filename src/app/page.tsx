@@ -77,13 +77,13 @@ export default function HomePage() {
               Bridging founders, businesses, universities, professionals and
               communities together to innovate Northwest Ohio.
             </p>
-            <Link
+            <a
               className="button"
-              href="/i419"
+              href="https://i419.org/"
               aria-label="Explore i419"
             >
               Explore Now
-            </Link>
+            </a>
           </div>
         </div>
       </section>
