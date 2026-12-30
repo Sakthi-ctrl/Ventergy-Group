@@ -7,9 +7,5 @@
       "destination": "/#studio",
       "permanent": true
     }
-  ],
-  "framework": null,
-  "buildCommand": null,
-  "installCommand": null,
-  "outputDirectory": "."
+  ]
 }
