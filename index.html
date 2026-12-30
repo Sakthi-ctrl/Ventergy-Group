@@ -1,56 +1,188 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" data-page="home">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Ventergy Venture Studio turns hard operating problems into independent companies.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ventergy Venture Studio</title>
-<link rel="stylesheet" href="site.css">
+<link rel="canonical" href="https://www.ventergygroup.com/">
+<meta name="description" content="Ventergy Venture Studio solves real-world operating problems and builds independent companies around the solutions."><meta name="theme-color" content="#050608">
+<meta property="og:title" content="Ventergy Venture Studio">
+<meta property="og:description" content="We solve real-world operating problems and build independent companies around the solutions.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.ventergygroup.com/assets/share.jpg">
+<script>(function(){var d=document.documentElement;if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;if(/[?&](still|motion|tour|nointro)=/.test(location.search))return;if(location.hash.length>1)return;var s=null;try{s=localStorage.getItem('vg-intro-seen')}catch(e){}if(/[?&]intro=(full|short)/.test(location.search))s=RegExp.$1==='short'?'1':null;d.classList.add('vg-intro');d.setAttribute('data-intro',s?'short':'full');})();</script>
+<link rel="icon" href="/assets/v-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/intro.css">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<header><div class="wrap nav">
-<a class="brand" href="index.html" aria-label="Ventergy Group home"><strong>Ventergy Group</strong></a>
-<nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#studio">The Studio</a><a href="#techhub">Innovate 41 North</a></nav>
-</div></header>
-<main>
-<section class="intro"><div class="wrap">
-<h1>Ventergy Venture Studio</h1>
-<p class="lead">We work alongside industry experts, founders, and early customers to turn hard operating problems into independent companies.</p>
-</div></section>
-<section class="projects" id="projects" aria-label="Projects"><div class="wrap">
-<ul class="grid project-areas">
-<li><img src="smart-energy.webp" width="480" height="520" alt="" loading="lazy"><h2>Smart Energy</h2></li>
-<li><img src="services.webp" width="480" height="520" alt="" loading="lazy"><h2>Service Tech</h2></li>
-<li><img src="civil-defense.webp" width="480" height="520" alt="" loading="lazy"><h2>Civil Defense</h2></li>
-<li><img src="enterprise-ai.webp" width="480" height="520" alt="" loading="lazy"><h2>Enterprise AI</h2></li>
-<li><img src="advanced-manufacturing.webp" width="480" height="520" alt="" loading="lazy"><h2>Advanced Manufacturing</h2></li>
-<li><img src="growth-marketing.webp" width="480" height="520" alt="" loading="lazy"><h2>Growth Marketing</h2></li>
-</ul>
-</div></section>
-<section class="section" id="studio"><div class="wrap split">
-<div><p class="tag">The Studio</p><h2>Together we grow!</h2></div>
-<div class="section-copy"><p class="lead">Operators, marketers, engineers, founders, and early customers build and test ideas together in our labs, then bring solutions to market that can scale.</p>
-<a class="button" href="studio/index.html" aria-label="Explore the Studio">Explore</a>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="field" aria-hidden="true"></canvas>
+
+<header class="nav vg-top">
+  <a class="brand vg-brand" href="/" aria-label="Ventergy Group home"><svg id="vg-logo" viewBox="0 0 200 180" aria-hidden="true"><path fill="#19E68C" d="M8 8h52l40 104 40-104h52L118 172H82z"/></svg><span class="vg-brand-word">Ventergy Group</span></a>
+  <nav aria-label="Main">
+    <a href="/#projects">Projects</a>
+    <a href="/#ventures">Ventures</a>
+    <a href="/#studio">The Studio</a>
+    <a class="keep" href="/i419">i419</a>
+  </nav>
+  <a class="btn" href="/apply">Apply</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-word">Menu</span><i aria-hidden="true"></i></button>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu">
+    <a href="/#projects"><span>01</span>Projects</a>
+    <a href="/#ventures"><span>02</span>Ventures</a>
+    <a href="/#studio"><span>03</span>The Studio</a>
+    <a class="keep" href="/i419"><span>04</span>i419</a>
+    <a href="/apply"><span>05</span>Apply</a>
+  </nav>
+  <p class="menu-foot">Ventergy Group<br>Venture Studio</p>
 </div>
-</div></section>
-<section class="section dark" id="techhub"><div class="wrap split">
-<div><p class="tag">Regional Initiative</p><h2>Innovate 41 North</h2></div>
-<div class="section-copy"><p class="lead">Bridging founders, businesses, universities, professionals and communities together to innovate Northwest Ohio.</p>
-<a class="button" href="techhub/index.html" aria-label="Explore Innovate 41 North">Explore</a>
-</div>
-</div></section>
+
+<div class="vg-page">
+<main id="main">
+  <section class="hero" id="top" data-track="hero">
+    <div class="wrap">
+      <p class="kicker">Ventergy Group</p>
+      <h1>Venture <br>Studio</h1>
+      <div class="lede">
+        <p>We solve <span class="nb">real-world</span> operating problems and build independent companies around the solutions.</p>
+        <a class="more" href="#projects">Explore <span aria-hidden="true">&darr;</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="track areas" id="projects" data-track="areas">
+    <div class="stage">
+      <div class="wrap">
+        <h2 class="kicker">Projects</h2>
+        <ol class="names">
+          <li data-area><span class="no">01 / 06</span><span class="name">Smart<br> Energy</span></li>
+          <li data-area><span class="no">02 / 06</span><span class="name">Service<br> Tech</span><span class="tag">Servira</span></li>
+          <li data-area><span class="no">03 / 06</span><span class="name">Fire and<br> Rescue</span></li>
+          <li data-area><span class="no">04 / 06</span><span class="name">Enterprise<br> AI</span></li>
+          <li data-area class="long"><span class="no">05 / 06</span><span class="name">Advanced<br> Manufacturing</span></li>
+          <li data-area><span class="no">06 / 06</span><span class="name">Growth<br> Marketing</span></li>
+        </ol>
+        <div class="gauge" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="track signal" id="signal-os" data-track="signal">
+    <div class="stage">
+      <div class="wrap">
+        <div class="sig">
+          <p class="kicker">Our method</p>
+          <h2>Signal OS</h2>
+          <p class="line">Signal OS is the method we use to turn a <span class="nb">real-world</span> problem into an independent company.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="land" data-track="land">
+    <section class="sec ventures" id="ventures">
+      <div class="wrap">
+        <header class="sec-head">
+          <h2 class="kicker">Ventures</h2>
+          <p class="sec-note">01 / 04</p>
+        </header>
+        <ul class="rows">
+          <li>
+            <span class="row-no">01</span>
+            <h3>Servira</h3>
+            <div class="row-info"><span class="label">Service Tech</span></div>
+          </li>
+          <li>
+            <span class="row-no">02</span>
+            <h3>AI marketing agency</h3>
+            <div class="row-info"><span class="label">Growth Marketing</span></div>
+          </li>
+          <li>
+            <span class="row-no">03</span>
+            <h3>Truss</h3>
+            <div class="row-info"><span class="label">AI platform</span><p>The AI-native growth system.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec partners" id="partners">
+      <div class="wrap">
+        <header class="sec-head">
+          <h2 class="kicker">Partners</h2>
+          <p class="sec-note">02 / 04</p>
+        </header>
+        <ul class="cols">
+          <li><a href="https://www.jacoby-group.com/" target="_blank" rel="noopener"><span class="row-no">01</span><strong>The Jacoby<br> Group</strong><span class="go" aria-hidden="true">&nearr;</span><span class="vh"> (opens in a new tab)</span></a></li>
+          <li><a href="https://www.northstar-factory.com/" target="_blank" rel="noopener"><span class="row-no">02</span><strong>Northstar<br> Factory</strong><span class="go" aria-hidden="true">&nearr;</span><span class="vh"> (opens in a new tab)</span></a></li>
+          <li><a href="https://trusshq.ai/" target="_blank" rel="noopener"><span class="row-no">03</span><strong>Truss</strong><span class="go" aria-hidden="true">&nearr;</span><span class="vh"> (opens in a new tab)</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="sec studio" id="studio">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker">The Studio</p>
+          <p class="sec-note">03 / 04</p>
+        </header>
+        <h2 class="big">Lab. Launch.<br> Growth.</h2>
+        <ol class="steps">
+          <li><span class="label">01 / Venture Lab</span><p>We work with operators and early customers to identify problems, test prototypes, and check demand and delivery.</p></li>
+          <li><span class="label">02 / Venture Launch</span><p>We form the founding team, win the first paying customers, and launch the venture as an independent company.</p></li>
+          <li><span class="label">03 / Venture Growth</span><p>We help ventures make sales and delivery repeatable, enter new markets, and raise capital when needed.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="sec team" id="team">
+      <div class="wrap">
+        <header class="sec-head">
+          <h2 class="kicker">The team</h2>
+          <p class="sec-note">04 / 04</p>
+        </header>
+        <ul class="people">
+          <li><figure><img src="/assets/team/paul-jacoby-jr.jpg" alt="Paul Jacoby Jr." width="532" height="665" loading="lazy"></figure><h3>Paul Jacoby Jr.</h3><p class="label">Chief Executive Officer</p></li>
+          <li><figure><img src="/assets/team/paul-jacoby-sr.jpg" alt="Paul Jacoby Sr." width="552" height="690" loading="lazy"></figure><h3>Paul Jacoby Sr.</h3><p class="label">Business Advisor</p></li>
+          <li><figure><img src="/assets/team/ramshankar-cs.jpg" alt="Ramshankar C S" width="385" height="481" loading="lazy"></figure><h3>Ramshankar C S</h3><p class="label">Strategy and Innovation Advisor</p></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <section class="close" id="apply" data-track="close">
+    <div class="wrap">
+      <p class="kicker">Apply</p>
+      <h2>Together<br> we grow<span class="dot">.</span></h2>
+      <ul class="paths">
+        <li><a href="/apply?path=venture"><span class="label">01</span>Build a venture with us<span class="go" aria-hidden="true">&rarr;</span></a></li>
+        <li><a href="/apply?path=investor"><span class="label">02</span>Invest with Ventergy<span class="go" aria-hidden="true">&rarr;</span></a></li>
+        <li><a href="/apply?path=team"><span class="label">03</span>Join the team<span class="go" aria-hidden="true">&rarr;</span></a></li>
+      </ul>
+    </div>
+  </section>
 </main>
-<footer class="foot"><div class="wrap">
-<div class="contact">
-<p><strong>Contact</strong> <a href="mailto:ventergy@jacoby-group.com">ventergy@jacoby-group.com</a></p>
-<ul class="footer-socials" aria-label="Social channels">
-<li aria-label="LinkedIn"><span aria-hidden="true">in</span></li>
-<li aria-label="YouTube"><span class="youtube-icon" aria-hidden="true"></span></li>
-<li aria-label="Instagram"><span class="instagram-icon" aria-hidden="true"></span></li>
-<li aria-label="X"><span aria-hidden="true">𝕏</span></li>
-</ul>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>&copy; Ventergy Group. All rights reserved.</span>
+    <nav aria-label="Footer"><a href="/#projects">Projects</a><a href="/#studio">The Studio</a><a class="keep" href="/i419">i419</a><a href="/apply">Apply</a><a href="/privacy">Privacy</a></nav>
+  </div>
+</footer>
 </div>
-<small>© Ventergy Group. All rights reserved.</small>
-</div></footer>
+
+<noscript><style>#field{display:none}.menu-btn{display:none}.nav nav{display:flex !important;flex-wrap:wrap;gap:6px 18px}.nav{height:auto;min-height:64px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap;gap:6px 18px;background:var(--bg)}.names { position: absolute; left: var(--pad); bottom: clamp(40px, 7vh, 76px); display: flex; flex-direction: column; gap: 6px; }.names li { position: static; opacity: 1; transform: none; flex-direction: row; align-items: baseline; gap: 18px; }.names .name { font-size: clamp(22px, 3.1vw, 48px); }.names .name br { display: none; }.names .no, .names .tag { margin: 0; white-space: nowrap; flex: none; }.gauge { display: none; }.hero { background: url(/assets/still-hero.jpg) center/cover no-repeat; }.areas .stage { background: url(/assets/still-areas.jpg) center/cover no-repeat; }.signal .stage { background: url(/assets/still-signal.jpg) center/cover no-repeat; }@media (max-width: 760px) {.hero { background-image: url(/assets/still-hero-p.jpg); }.areas .stage { background-image: url(/assets/still-areas-p.jpg); }.signal .stage { background-image: url(/assets/still-signal-p.jpg); }.names { gap: 10px; }.names li { gap: 10px; }.names .no { display: none; }.names .name, .names .long .name { font-size: clamp(16px, 5vw, 34px); }.names .tag { padding: 5px 10px 4px; font-size: 11px; }}.close { background: url(/assets/still-hero.jpg) center/cover no-repeat; }@media (max-width: 760px) {.close { background-image: url(/assets/still-hero-p.jpg); }}</style></noscript>
+<script src="/assets/nav.js"></script>
+<script src="/assets/base.js"></script>
+<script src="/assets/scene.js"></script>
+<script src="/assets/intro.js" defer></script>
 </body>
 </html>

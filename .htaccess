@@ -1,0 +1,6 @@
+# Ventergy site. Apache hosts (Hostinger and others) read this file.
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+RewriteEngine On
+RewriteRule ^studio/?$ /#studio [R=301,NE,L]

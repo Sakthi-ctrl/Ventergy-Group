@@ -1,0 +1,367 @@
+{
+ "areas": [
+  "Smart Energy",
+  "Service Tech",
+  "Fire and Rescue",
+  "Enterprise AI",
+  "Advanced Manufacturing",
+  "Growth Marketing"
+ ],
+ "paths": {
+  "venture": {
+   "label": "Build a venture with us",
+   "kicker": "Startup application",
+   "who": "Industry leaders, operators and founders with a real problem worth a company.",
+   "steps": [
+    {
+     "title": "The problem",
+     "questions": [
+      {
+       "id": "you_are",
+       "type": "one",
+       "required": true,
+       "label": "Which sounds most like you?",
+       "options": [
+        "An industry leader with a problem worth solving",
+        "A founder with an early company",
+        "An operator with an idea and no company yet"
+       ]
+      },
+      {
+       "id": "area",
+       "type": "one",
+       "required": true,
+       "label": "Which field is it in?",
+       "options": [
+        "@areas",
+        "Something else"
+       ]
+      },
+      {
+       "id": "problem",
+       "type": "text",
+       "required": true,
+       "max": 1500,
+       "label": "What problem do you see, and who has it?",
+       "hint": "Plain words. Who loses time or money today, and why nothing fixes it yet."
+      },
+      {
+       "id": "stage",
+       "type": "one",
+       "required": true,
+       "label": "How far along is it?",
+       "options": [
+        "An idea",
+        "Customers are asking for it",
+        "A working prototype",
+        "Paying customers"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "What you bring",
+     "questions": [
+      {
+       "id": "bring",
+       "type": "many",
+       "required": true,
+       "label": "What do you bring to the table?",
+       "options": [
+        "Deep industry knowledge",
+        "Customers or distribution",
+        "A team",
+        "Capital",
+        "Technology or a prototype",
+        "Data"
+       ]
+      },
+      {
+       "id": "commitment",
+       "type": "one",
+       "required": true,
+       "label": "How involved do you want to be?",
+       "options": [
+        "Full time, as a founder",
+        "Part time to start",
+        "As a partner company or advisor"
+       ]
+      },
+      {
+       "id": "timing",
+       "type": "one",
+       "required": true,
+       "label": "When do you want to start?",
+       "options": [
+        "Now",
+        "In the next 3 months",
+        "Later this year",
+        "Just exploring"
+       ]
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "company": "Company (if you have one)",
+    "company_required": false
+   },
+   "done": {
+    "title": "Your application is in.",
+    "next": [
+     "The studio team reads every application.",
+     "If there is a fit, we reach out to set a first conversation about the problem.",
+     "From there it can move into the Venture Lab: testing the idea with real customers."
+    ]
+   }
+  },
+  "investor": {
+   "label": "Invest with Ventergy",
+   "kicker": "Investor interest",
+   "who": "Individuals, family offices, funds and strategic partners who want in on what we build.",
+   "steps": [
+    {
+     "title": "Your focus",
+     "questions": [
+      {
+       "id": "investor_type",
+       "type": "one",
+       "required": true,
+       "label": "How do you invest?",
+       "options": [
+        "Individual or angel",
+        "Family office",
+        "Venture fund",
+        "Corporate or strategic",
+        "Something else"
+       ]
+      },
+      {
+       "id": "interests",
+       "type": "many",
+       "required": true,
+       "label": "Which fields interest you?",
+       "options": [
+        "The whole studio",
+        "@areas"
+       ]
+      },
+      {
+       "id": "check",
+       "type": "one",
+       "required": true,
+       "label": "A typical check size",
+       "options": [
+        "Under $50K",
+        "$50K to $250K",
+        "$250K to $1M",
+        "Over $1M",
+        "Prefer to discuss"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How you like to work",
+     "questions": [
+      {
+       "id": "accredited",
+       "type": "one",
+       "required": true,
+       "label": "Are you an accredited investor?",
+       "options": [
+        "Yes",
+        "No",
+        "Not sure"
+       ]
+      },
+      {
+       "id": "involvement",
+       "type": "many",
+       "required": false,
+       "label": "Beyond capital, how would you like to be involved?",
+       "options": [
+        "Capital only",
+        "A board or advisory seat",
+        "Introductions to customers",
+        "Co-building in my industry"
+       ]
+      },
+      {
+       "id": "note",
+       "type": "text",
+       "required": false,
+       "max": 1500,
+       "label": "Anything we should know?"
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "company": "Firm or family office",
+    "company_required": false
+   },
+   "fine_print": "Sharing interest here is not an offer to sell or a request to buy any security.",
+   "done": {
+    "title": "Thank you. We have your details.",
+    "next": [
+     "A partner reads every investor note personally.",
+     "If the timing and focus line up, we reach out to set a call.",
+     "Updates on new ventures go to investors we have spoken with."
+    ]
+   }
+  },
+  "team": {
+   "label": "Join the team",
+   "kicker": "Team member",
+   "who": "Engineers, builders, media and growth people who want to help launch companies.",
+   "steps": [
+    {
+     "title": "What you do",
+     "questions": [
+      {
+       "id": "discipline",
+       "type": "one",
+       "required": true,
+       "label": "What is your main craft?",
+       "options": [
+        "Engineering and AI",
+        "Product and design",
+        "Media and content",
+        "Sales and growth",
+        "Operations and finance",
+        "Something else"
+       ]
+      },
+      {
+       "id": "arrangement",
+       "type": "many",
+       "required": true,
+       "label": "What kind of work are you open to?",
+       "options": [
+        "Full time",
+        "Part time",
+        "Contract or project",
+        "Advisor"
+       ]
+      },
+      {
+       "id": "interests",
+       "type": "many",
+       "required": false,
+       "label": "Any fields you are drawn to?",
+       "options": [
+        "@areas"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Your work",
+     "questions": [
+      {
+       "id": "built",
+       "type": "text",
+       "required": true,
+       "max": 1500,
+       "label": "What have you built or shipped that you are proud of?"
+      },
+      {
+       "id": "link",
+       "type": "line",
+       "required": false,
+       "max": 300,
+       "label": "Portfolio, GitHub or LinkedIn",
+       "hint": "A link is the fastest way for us to see your work."
+      },
+      {
+       "id": "location",
+       "type": "line",
+       "required": true,
+       "max": 120,
+       "label": "Where are you based?"
+      },
+      {
+       "id": "start",
+       "type": "one",
+       "required": true,
+       "label": "When could you start?",
+       "options": [
+        "Now",
+        "Within a month",
+        "Within 3 months",
+        "Just exploring"
+       ]
+      }
+     ]
+    }
+   ],
+   "contact": {
+    "company": "Current company",
+    "company_required": false
+   },
+   "done": {
+    "title": "Thanks. You are on our radar.",
+    "next": [
+     "We read every note and keep it on file as new ventures form.",
+     "When a role fits what you do, we reach out directly.",
+     "No role open today does not mean no role tomorrow."
+    ]
+   }
+  }
+ },
+ "contact_step": {
+  "title": "About you",
+  "questions": [
+   {
+    "id": "name",
+    "type": "line",
+    "required": true,
+    "max": 120,
+    "label": "Your name"
+   },
+   {
+    "id": "email",
+    "type": "email",
+    "required": true,
+    "max": 160,
+    "label": "Email"
+   },
+   {
+    "id": "phone",
+    "type": "line",
+    "required": false,
+    "max": 40,
+    "label": "Phone"
+   },
+   {
+    "id": "company",
+    "type": "line",
+    "required": false,
+    "max": 160,
+    "label": "@company"
+   },
+   {
+    "id": "role",
+    "type": "line",
+    "required": false,
+    "max": 120,
+    "label": "Your role or title"
+   },
+   {
+    "id": "heard",
+    "type": "one",
+    "required": false,
+    "label": "How did you hear about Ventergy?",
+    "options": [
+     "A referral",
+     "LinkedIn",
+     "An i419 event",
+     "Search or an AI assistant",
+     "News or a podcast",
+     "Something else"
+    ]
+   }
+  ]
+ }
+}

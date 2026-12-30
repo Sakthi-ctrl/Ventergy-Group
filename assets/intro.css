@@ -1,0 +1,14 @@
+.vg-intro-canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 9999; pointer-events: none; }
+.vg-intro, .vg-intro body { background: #050608; }
+.vg-page, .vg-top nav, .vg-brand-word { transition: opacity .6s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+.vg-intro:not(.vg-intro-rise) .vg-page { opacity: 0; transform: translateY(32px); }
+.vg-intro:not(.vg-intro-rise) .vg-top nav, .vg-intro:not(.vg-intro-rise) .vg-brand-word { opacity: 0; }
+.vg-intro #vg-logo { visibility: hidden; }
+.vg-intro .vg-page, .vg-intro .vg-top nav, .vg-intro .vg-brand-word { animation: vg-safe 0s 8s forwards; }
+.vg-intro #vg-logo { animation: vg-safe-logo 0s 8s forwards; }
+@keyframes vg-safe { to { opacity: 1; transform: none; } }
+@keyframes vg-safe-logo { to { visibility: visible; } }
+
+#vg-logo { display: block; width: 30px; height: 27px; flex: none; animation: vg-pulse 2.4s ease-in-out infinite; }
+@keyframes vg-pulse { 0%, 100% { filter: drop-shadow(0 0 2px rgba(25,230,140,.35)); } 50% { filter: drop-shadow(0 0 7px rgba(25,230,140,.75)); } }
+@media (prefers-reduced-motion: reduce) { #vg-logo { animation: none; } }
